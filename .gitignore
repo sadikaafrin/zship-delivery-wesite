@@ -1,0 +1,5 @@
+node_modules
+.env
+.vercel
+.env*.local
+zap-shift-firebase-adminsdk.json
